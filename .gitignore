@@ -26,3 +26,9 @@ htmlcov/
 .DS_Store
 *.swp
 .idea/
+
+# Generated simulation caches and logs
+*.npz
+**/out/cache/
+**/out/*.log
+**/out/*_log.txt
